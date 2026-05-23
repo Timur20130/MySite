@@ -1,0 +1,67 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: white
+}
+
+h2 {
+    font-size: 24px;  
+    margin-bottom: 50px;
+    height: 50px;
+    background-color: rgb(32, 32, 32);
+    border: 2px solid rgb(65, 65, 65);
+    border-radius: 15px;
+  }
+
+h3 {
+    font-size: 24px;  
+    margin-bottom: 50px;
+    height: 250px;
+    background-color: rgb(32, 32, 32);
+    border: 2px solid rgb(65, 65, 65);
+    border-radius: 15px;
+  }
+
+h4 {
+    font-size: 24px;  
+    margin-bottom: 50px;
+    height: 250px;
+    background-color: rgb(32, 32, 32);
+    border: 2px solid rgb(65, 65, 65);
+    border-radius: 15px;
+  }
+
+  h5 {
+    font-size: 24px;  
+    margin-bottom: 50px;
+    height: 250px;
+    background-color: rgb(32, 32, 32);
+    border: 2px solid rgb(65, 65, 65);
+    border-radius: 15px;
+  
+  }
+
+  p {
+    font-size: 24px;  
+    margin-bottom: 50px;
+    height: 50px;
+    background-color: rgb(32, 32, 32);
+    border: 2px solid rgb(65, 65, 65);
+    border-radius: 15px;
+  }
+
+a {
+    font-size: 24px;
+    color:rgb(23, 26, 196);
+    border: none;
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+}
